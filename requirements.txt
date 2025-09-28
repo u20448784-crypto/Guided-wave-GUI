@@ -1,0 +1,25 @@
+# PiSonicRod Enhanced - Requirements
+# Core GUI frameworks (PySide6 preferred, PyQt5 fallback)
+PySide6>=6.5.0
+PyQt5>=5.15.0
+
+# Scientific computing
+numpy>=1.20.0
+scipy>=1.7.0
+pandas>=1.3.0
+
+# Plotting and visualization
+pyqtgraph>=0.13.0
+
+# System monitoring and hardware detection
+psutil>=5.8.0
+
+# Excel export support
+openpyxl>=3.0.0
+
+# Optional: Enhanced Excel support
+xlsxwriter>=3.0.0
+
+# Development tools (optional)
+typing-extensions>=4.0.0
+matplotlib
